@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<spaceMissions>
+
+    <mission>
+        <name>Chandrayaan-3</name>
+        <year>2023</year>
+        <agency>ISRO</agency>
+        <purpose>Moon exploration</purpose>
+    </mission>
+
+    <mission>
+        <name>Mangalyaan</name>
+        <year>2013</year>
+        <agency>ISRO</agency>
+        <purpose>Mars exploration</purpose>
+    </mission>
+
+    <mission>
+        <name>Aditya-L1</name>
+        <year>2023</year>
+        <agency>ISRO</agency>
+        <purpose>Study of the Sun</purpose>
+    </mission>
+
+    <mission>
+        <name>Gaganyaan</name>
+        <year>Upcoming</year>
+        <agency>ISRO</agency>
+        <purpose>Human spaceflight programme</purpose>
+    </mission>
+
+</spaceMissions>
