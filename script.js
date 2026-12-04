@@ -268,3 +268,67 @@ if (xmlMissionData) {
                 "Unable to load XML data: " + error.message;
         });
 }
+.space-club-section {
+  background-color: #0b162c; 
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  padding: 40px 20px 20px;
+}
+
+.club-container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.club-container h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/*  (Your Name & Your Email) */
+#spaceClubForm input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: #333333;
+  box-sizing: border-box;
+}
+
+
+.register-btn {
+  background-color: #28a745;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.register-btn:hover {
+  background-color: #218838;
+}
+
+
+.error-msg {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-top: 12px;
+  min-height: 20px;
+}
+
+
+.site-footer {
+  margin-top: 40px;
+  padding-top: 15px;
+  border-top: 1px solid #1e2d4a;
+  text-align: center;
+  color: #a0aec0;
+  font-size: 14px;
+}
